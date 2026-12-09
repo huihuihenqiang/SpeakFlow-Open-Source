@@ -1,4 +1,6 @@
 # SpeakFlow 口语练习室
+## GPT pro送的额度用不完？可以自己搞一个雅思口语练习工具使用哦！
+<img width="310" height="600" alt="1ca1486414b782c66d55ced996d4e41b" src="https://github.com/user-attachments/assets/c1e10166-68a5-4678-bca3-626a8f12d417" />
 
 SpeakFlow 是一个个人自托管的英语学习工具。手机上可以准备口语题、和语音教练练习、回看本场表现，也可以收听带同步字幕的英语播客。支持 Android 8 及以上，也可在浏览器使用。
 
@@ -109,24 +111,6 @@ docker compose cp app:/state/before-upgrade.sqlite3 ./backups/before-upgrade.sql
 
 备份、转录、私有资料及项目 Key 都属于部署数据。手机从旧 APK 覆盖升级需要同一个签名证书。[Android 构建与签名](mobile/BUILD.md)
 
-## 把干净源码发布到 GitHub
-
-这个流程从公开源码压缩包新建一份只有一次初始提交的仓库。发布脚本只复制发布清单中已校验的文件，Git 提交使用 GitHub 的 noreply 邮箱。请选一个尚未创建的仓库名。
-
-1. 安装 [GitHub CLI](https://cli.github.com/)，运行 `gh auth login --hostname github.com --git-protocol https`。
-2. 解压公开源码包，进入解压目录。要先建私有仓库，执行下面的命令，将 `YOUR_NAME` 换成自己的 GitHub 用户名。
-
-```sh
-python3 scripts/publish_github.py YOUR_NAME/speakflow
-```
-
-要直接公开且选择 MIT 作为项目原创代码的许可证，执行：
-
-```sh
-python3 scripts/publish_github.py YOUR_NAME/speakflow --public --license mit
-```
-
-用 `python3 scripts/publish_github.py --check` 可在本机核对发布包。若已经用脚本创建私有仓库，可在该仓库的 GitHub 设置中调整可见性。第三方素材依原署名与许可分发，包括 [播放器素材](docs/HOST_FILM.md)、[ECDICT 词典](data/ECDICT-LICENSE.txt) 和 [字体及界面素材授权](web/licenses/)。
 
 ## 本地开发和验证
 
