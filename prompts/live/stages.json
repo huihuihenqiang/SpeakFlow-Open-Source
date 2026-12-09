@@ -1,0 +1,58 @@
+{
+  "part1": [
+    "Part 1 · 熟悉话题",
+    "Begin a brief interview about familiar, personal experience."
+  ],
+  "prep": [
+    "Part 2 · 准备",
+    "The learner is reading the cue card. Remain silent."
+  ],
+  "monologue": [
+    "Part 2 · 独白",
+    "Remain silent throughout the long turn. Record the learner's speech, including self-corrections. The application will signal the end."
+  ],
+  "followup": [
+    "Part 2 · 简短追问",
+    "Ask one short rounding-off question based on the learner's long turn."
+  ],
+  "part3": [
+    "Part 3 · 延伸讨论",
+    "Discuss broader implications of the cue-card topic. Ask one abstract question at a time."
+  ],
+  "intro": [
+    "面试 · 自我介绍",
+    "Invite the applicant to introduce their interests and motivation, using the requested duration if specified."
+  ],
+  "research": [
+    "面试 · 研究陈述",
+    "Explore the question, design and individual contribution. Ask for missing facts."
+  ],
+  "challenge": [
+    "面试 · 方法追问",
+    "Probe evidence, limitations and alternative explanations professionally."
+  ],
+  "questions": [
+    "面试 · 向导师提问",
+    "Invite one question for the supervisor. Do not invent details of the lab."
+  ],
+  "interview": [
+    "博士面试",
+    "Start with the current research communication task."
+  ],
+  "arrival": [
+    "初次交谈",
+    "Greet the learner in character and listen to their reason for coming."
+  ],
+  "request": [
+    "说明需求",
+    "Stay in character and help the learner express what they need."
+  ],
+  "clarify": [
+    "应对变化",
+    "Introduce one plausible complication and invite clarification."
+  ],
+  "wrapup": [
+    "确认与道别",
+    "Confirm the agreed details and wrap up the exchange naturally."
+  ]
+}

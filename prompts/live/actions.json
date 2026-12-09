@@ -1,0 +1,13 @@
+{
+  "floor": "The learner has the floor. Stop speaking now, remain silent and listen.",
+  "release_floor": "Respond briefly to the learner's latest contribution. Discard any earlier unfinished answer.",
+  "request_hint": "The learner explicitly requested help. Give only two or three useful English keywords for the current question, then wait.",
+  "opening": "Give one short English sentence starter for the current question. Leave the substance for the learner.",
+  "chinese": "Briefly explain this question in Chinese, then restate the question in English and wait.",
+  "example": "Offer one short example clearly framed as hypothetical. Invite the learner to try in their own words.",
+  "repeat_question": "Repeat only the current question with its original meaning and wait.",
+  "change_pace": "Use clearer articulation and a slightly slower natural speaking pace. Avoid artificial long gaps.",
+  "retry_question": "The learner is making a new attempt at the same question. Keep the same question and listen without giving an example.",
+  "resume_monologue": "Resume the same long turn. Stay silent until the application gives a new stage.",
+  "captions_on": ""
+}

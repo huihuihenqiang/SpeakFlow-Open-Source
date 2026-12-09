@@ -1,0 +1,70 @@
+{
+  "seed-everyday-luggage-guided": {
+    "title": "在机场寻找行李",
+    "items": [
+      {
+        "kind": "phrase",
+        "text": "I arrived on flight …",
+        "audio": "luggage-01.mp3"
+      },
+      {
+        "kind": "phrase",
+        "text": "It’s a … suitcase.",
+        "audio": "luggage-02.mp3"
+      },
+      {
+        "kind": "phrase",
+        "text": "It has … on the front.",
+        "audio": "luggage-03.mp3"
+      },
+      {
+        "kind": "phrase",
+        "text": "Mine is different because …",
+        "audio": "luggage-04.mp3"
+      },
+      {
+        "kind": "phrase",
+        "text": "You can reach me at …",
+        "audio": "luggage-05.mp3"
+      },
+      {
+        "kind": "sentence",
+        "text": "I arrived on flight number … from … ."
+      },
+      {
+        "kind": "sentence",
+        "text": "My suitcase is medium-sized, dark blue, and has wheels.",
+        "audio": "luggage-07.mp3"
+      },
+      {
+        "kind": "sentence",
+        "text": "There’s a bright red ribbon around the handle.",
+        "audio": "luggage-08.mp3"
+      },
+      {
+        "kind": "sentence",
+        "text": "The other bag looks similar, but mine has a small white tag on the side.",
+        "audio": "luggage-09.mp3"
+      },
+      {
+        "kind": "sentence",
+        "text": "You can reach me on my mobile number or at my hotel.",
+        "audio": "luggage-10.mp3"
+      },
+      {
+        "kind": "passage",
+        "text": "I arrived on flight number … from … . My suitcase is a medium-sized, dark blue one with wheels. I’m not sure whether it was left on the plane or taken to the wrong area, so I’d be grateful if you could check both places.",
+        "audio": "luggage-11.mp3"
+      },
+      {
+        "kind": "passage",
+        "text": "My suitcase is dark blue, and there’s a bright red ribbon around the handle. It also has a small white tag on the side. The ribbon should make it easier to spot, especially because several bags on this flight look similar.",
+        "audio": "luggage-12.mp3"
+      },
+      {
+        "kind": "passage",
+        "text": "You can reach me on my mobile number, which is … . I’m staying at …, so the desk could also contact me there. Please let me know when the suitcase is found, because I’ll need to arrange how to collect it."
+      }
+    ]
+  }
+}

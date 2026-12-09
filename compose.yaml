@@ -1,0 +1,36 @@
+services:
+  app:
+    build: .
+    env_file: .env
+    environment:
+      DATABASE_PATH: /state/speakflow.db
+    ports:
+      - "127.0.0.1:${PORT:-3000}:3000"
+    volumes:
+      - speakflow-data:/state
+    restart: unless-stopped
+    stop_grace_period: 45s
+    init: true
+  caddy:
+    image: caddy:2-alpine@sha256:003a97808e781aa9f7e75cc2f43d34d461099031faf5e20faefb9f61126836f0
+    profiles: [https]
+    environment:
+      DOMAIN: "${DOMAIN:-localhost}"
+      NO_PROXY: "${NO_PROXY:-localhost,127.0.0.1},app"
+      no_proxy: "${no_proxy:-localhost,127.0.0.1},app"
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy-data:/data
+      - caddy-config:/config
+    depends_on:
+      app:
+        condition: service_healthy
+    restart: unless-stopped
+volumes:
+  speakflow-data:
+  caddy-data:
+  caddy-config:

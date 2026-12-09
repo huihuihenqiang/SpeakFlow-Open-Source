@@ -1,0 +1,43 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Android capture transport test</title>
+<button id="start" style="height:60px">开启系统录音</button><button id="end" style="height:60px">停止</button><pre id="result">READY_FOR_TAP</pre>
+<script src="/native-mic-test.js"></script>
+<script>
+"use strict";
+// Test server serves the production web/native-mic.mjs with only ES-module export
+// removed for older Android test WebViews. No microphone samples are recorded.
+location.hash="/live/test-id";
+var input,left,right,timer,stream;
+function note(s){document.getElementById("result").textContent+="\n"+s;console.info(s);}
+function gather(pc){return new Promise(function(resolve){function check(){if(pc.iceGatheringState==="complete"){pc.removeEventListener("icegatheringstatechange",check);resolve();}}pc.addEventListener("icegatheringstatechange",check);check();setTimeout(resolve,2400);});}
+function stats(report){var bytes=0;report.forEach(function(s){if(s.type==="inbound-rtp" && (s.kind==="audio" || s.mediaType==="audio" || (!s.kind && !s.mediaType)))bytes+=Number(s.bytesReceived)||0;});return bytes;}
+function stop(){
+  clearInterval(timer);
+  if(input)input.cancel();
+  if(stream)stream.getTracks().forEach(function(t){t.stop();});
+  if(left)left.close();if(right)right.close();
+  note("SYSTEM_MIC_STOP "+(stream?stream.getAudioTracks()[0].readyState:"no-stream"));
+}
+document.getElementById("start").onclick=function(){
+  this.disabled=true;note("TAP");
+  try{input=systemMicrophone("test-id",note);}catch(e){note("ERROR "+e);return;}
+  input.ready.then(function(info){note("NATIVE_READY "+JSON.stringify(info));return input.stream();}).then(async function(s){
+    stream=s;stream.getAudioTracks()[0].enabled=true;input.setEnabled(true);
+    left=new RTCPeerConnection();right=new RTCPeerConnection();
+    if(left.addTrack)left.addTrack(stream.getAudioTracks()[0],stream);else left.addStream(stream);
+    await left.setLocalDescription(await left.createOffer());await gather(left);
+    await right.setRemoteDescription(left.localDescription);
+    await right.setLocalDescription(await right.createAnswer());await gather(right);
+    await left.setRemoteDescription(right.localDescription);
+    var passes=0;
+    timer=setInterval(async function(){
+      var n=input.receivedSamples(), bytes=stats(await right.getStats());
+      note("PCM_SAMPLES="+n+" RTP_BYTES="+bytes);
+      if(n>0 && bytes>0){note("SYSTEM_MIC_RTP_OK");clearInterval(timer);}
+      else if(++passes>12){note("NO_LOOPBACK_BYTES");clearInterval(timer);}
+    },600);
+  }).catch(function(e){note("ERROR "+e);});
+};
+document.getElementById("end").onclick=stop;
+window.addEventListener("pagehide",stop);
+</script></html>

@@ -1,0 +1,137 @@
+<!DOCTYPE html><html lang="zh-CN"><meta charset="utf-8"><title>Local WebRTC audio regression fixture</title>
+<meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="/web/styles.css"><link rel="stylesheet" href="/web/live.css"><main id="live-root"></main>
+<script type="module">
+import {mountLive} from '/web/live.js';
+import {gatherCandidates} from '/web/rtc.mjs';
+
+const NativePeer = window.RTCPeerConnection;
+const NativeAudio = window.Audio;
+const peers = [], senders = [], outputs = [], tones = [], gains = [];
+const context = new AudioContext();
+const state = {
+  id:'local-lesson', scenario:{titleZh:'本地音轨测试',stagePlan:[]}, mode:'ielts', style:'guided',
+  stage:'part1',stage_index:0,stage_label:'Part 1',status:'ready',gate:'open',input_enabled:true,
+  remaining_seconds:240, clock_running:false, transport:'keep', notes:'', version:1
+};
+let permissionAck;
+window.Audio = class extends NativeAudio {
+  constructor(...args) {
+    super(...args);
+    // Inspect the audio actually assigned to the production HTML media sink.
+    // captureStream reads the element's media track. Physical output is not measured.
+    const analyser = context.createAnalyser();
+    analyser.fftSize = 2048;
+    analyser.smoothingTimeConstant = 0;
+    this.addEventListener('playing', () => {
+      this.fixturePlayStart = context.currentTime;
+      const captured = this.captureStream();
+      if (captured.getAudioTracks().length) {
+        const source = context.createMediaStreamSource(captured);
+        source.connect(analyser); // analysis only; no second audible path
+      }
+    });
+    outputs.push({audio:this,analyser});
+  }
+};
+window.RTCPeerConnection = class extends NativePeer {
+  constructor(options) { super(window.localTestIce || options); peers.push(this); }
+};
+
+async function offer(sdp) {
+  const remote = new NativePeer(window.localTestIce), idx = senders.length;
+  senders.push(remote);
+  const oscillator = context.createOscillator();
+  oscillator.frequency.value = idx === 0 ? 440 : 880;
+  const gain = context.createGain(); gain.gain.value = 0.4;
+  gains.push(gain.gain);
+  const remoteSource = context.createMediaStreamDestination();
+  oscillator.connect(gain).connect(remoteSource);
+  oscillator.start(); tones.push(oscillator);
+  await context.resume();
+  remote.ondatachannel = ({channel}) => {
+    if (channel.label !== 'oai-events') throw Error('Unexpected channel');
+    channel.addEventListener('open',() => channel.send(JSON.stringify({type:'session.started',event_id:'local-'+idx})));
+    window.fixture.channel = channel;
+  };
+  // This peer receives the browser's fake hardware microphone and transmits a distinguishable tone.
+  remote.addTrack(remoteSource.stream.getAudioTracks()[0],remoteSource.stream);
+  await remote.setRemoteDescription({type:'offer',sdp});
+  await remote.setLocalDescription(await remote.createAnswer());
+  await gatherCandidates(remote,new AbortController().signal);
+  Object.assign(state,{live_id:'local-'+idx,status:'ready',transport:'keep'});
+  state.version++;
+  return {session_id:state.live_id,answer:remote.localDescription.sdp};
+}
+
+const realFetch = window.fetch.bind(window);
+window.fetch = async (path,opts={}) => {
+  if (!(typeof path==='string' && path.startsWith('/api/'))) return realFetch(path,opts);
+  const body=opts.body ? JSON.parse(opts.body) : {};
+  let result;
+  if(path === '/api/me') result={configured:true};
+  else if(path.endsWith('/transcript')) result=[];
+  else if(path==='/api/settings') result={captions:'both'};
+  else if(path === '/api/attempts/local-lesson') result=state;
+  else if(path === '/api/live') {
+    result=await offer(body.offer);
+    if (!window.fixture.authorized) {
+      await new Promise(resolve=>{permissionAck=resolve; window.fixture.waiting=true;});
+    }
+    result.state={...state};
+  }
+  else if(path.endsWith('/heartbeat')) {
+    if(!body.ready) window.fixture.extraHandshake=true;
+    if(body.ready) state.status='running';
+    result={state,status:'active'};
+  } else if(path.endsWith('/actions')) {
+    window.fixture.actions.push(body.action);
+    throw Error('Unexpected control '+body.action);
+  } else if(path.endsWith('/close')) {
+    // Keep the old signal generator alive so its tail exists even while session two starts.
+    state.live_id=null;
+    state.status=body.reason==='rotate'?'ready':'paused';
+    result={status:'closed',reason:body.reason};
+  } else throw Error('Unexpected endpoint '+path);
+  return Response.json(result);
+};
+
+function peak(index) {
+  const tap=outputs[index]?.analyser;
+  if(!tap)return {power:-Infinity,hz:0};
+  const spectrum=new Float32Array(tap.frequencyBinCount);
+  tap.getFloatFrequencyData(spectrum);
+  let bin=0;
+  for(let i=1;i<spectrum.length;i++) if(spectrum[i]>spectrum[bin])bin=i;
+  return {power:spectrum[bin],hz:bin*context.sampleRate/tap.fftSize};
+}
+function bandLevel(index,hz) {
+  const tap=outputs[index].analyser;
+  const spectrum=new Float32Array(tap.frequencyBinCount);
+  tap.getFloatFrequencyData(spectrum);
+  const bin=Math.round(hz*tap.fftSize/context.sampleRate);
+  return Math.max(...spectrum.slice(bin-1,bin+2));
+}
+function inspect(index) {
+  const pc=peers[index], audio=outputs[index].audio;
+  return {muted:audio.muted,paused:audio.paused,attached:!!audio.srcObject,
+    remoteEnabled:pc.getReceivers()[0]?.track?.enabled??false,
+    micEnabled:pc.getSenders()[0]?.track?.enabled??false,closed:pc.connectionState==='closed'};
+}
+async function received(index) {
+  const result=await senders[index].getStats();
+  return Array.from(result.values()).find(s=>s.type==='inbound-rtp' && s.kind==='audio')||{};
+}
+window.fixture={peers,senders,tones,inspect,peak,bandLevel,actions:[],
+  endTone:i=>gains[i].setValueAtTime(0,context.currentTime),
+  authorize:()=>{window.fixture.authorized=true;permissionAck();},
+  get windowIsFresh() {
+    return context.currentTime-outputs[1].audio.fixturePlayStart >= 2*outputs[1].analyser.fftSize/context.sampleRate;
+  },
+  started:i=>!!peers[i] && peers[i].connectionState==='connected' && document.querySelector('[data-id=orb]')?.dataset.connected==='true',
+  toneAt:(i,hz)=>{const v=peak(i); return v.power>-50 && Math.abs(v.hz-hz)<35;},
+  silentAt:i=>peak(i).power < -85,
+  microphoneActive:async i=>(await received(i)).totalSamplesReceived>1000 && inspect(i).micEnabled,
+  receivedSamples:async i=>(await received(i)).totalSamplesReceived || 0,
+};
+window.fixture.unmount=mountLive(document.getElementById('live-root'),'local-lesson',()=>{},true);
+</script></html>

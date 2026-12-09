@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: speakflow
+    runtime: docker
+    plan: starter
+    region: singapore
+    healthCheckPath: /healthz
+    disk:
+      name: speakflow-data
+      mountPath: /state
+      sizeGB: 1
+    envVars:
+      - key: DATABASE_PATH
+        value: /state/speakflow.db
+      - key: PORT
+        value: "3000"
+      - key: COOKIE_SECURE
+        value: "true"
+      - key: APP_PASSWORD
+        generateValue: true

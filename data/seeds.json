@@ -1,0 +1,1040 @@
+[
+  {
+    "mode": "ielts",
+    "topicId": "work-study",
+    "titleZh": "工作与学习的节奏",
+    "skill": "安排先后顺序",
+    "questions": [
+      "When do you find it easiest to concentrate?",
+      "Describe a change that made your working or studying day easier.",
+      "Would you keep that routine next year?",
+      "How much freedom should people have to organise their working hours?"
+    ],
+    "bullets": [
+      "your old routine",
+      "what you changed",
+      "who noticed the difference"
+    ],
+    "keywords": [
+      "routine",
+      "adjustment",
+      "result"
+    ]
+  },
+  {
+    "mode": "ielts",
+    "topicId": "hometown",
+    "titleZh": "家乡的一条街",
+    "skill": "比较过去与现在",
+    "questions": [
+      "What part of your hometown do you visit most often?",
+      "Describe a street in your hometown that has changed.",
+      "Would you take a visitor there?",
+      "Who should decide which parts of a town are preserved?"
+    ],
+    "bullets": [
+      "what it used to look like",
+      "what looks different now",
+      "how local people feel"
+    ],
+    "keywords": [
+      "before",
+      "now",
+      "residents"
+    ]
+  },
+  {
+    "mode": "ielts",
+    "topicId": "habit",
+    "titleZh": "坚持下来的习惯",
+    "skill": "说明因果",
+    "questions": [
+      "What do you usually do first in the morning?",
+      "Describe a small habit that you managed to keep.",
+      "Was it difficult to keep going?",
+      "Can schools help children form habits that last into adulthood?"
+    ],
+    "bullets": [
+      "when you started",
+      "what helped you remember",
+      "what difference it made"
+    ],
+    "keywords": [
+      "cue",
+      "routine",
+      "benefit"
+    ]
+  },
+  {
+    "mode": "ielts",
+    "topicId": "skill",
+    "titleZh": "学会一项困难技能",
+    "skill": "用细节说明进步",
+    "questions": [
+      "Do you enjoy learning things by yourself?",
+      "Describe a skill that took several attempts to learn.",
+      "Who would you like to teach this skill to?",
+      "How has technology changed the way adults learn difficult skills?"
+    ],
+    "bullets": [
+      "what you wanted to do",
+      "where you got stuck",
+      "what finally helped"
+    ],
+    "keywords": [
+      "first attempt",
+      "practice",
+      "breakthrough"
+    ]
+  },
+  {
+    "mode": "ielts",
+    "topicId": "setback",
+    "titleZh": "遇到困难之后",
+    "skill": "讲清转折点",
+    "questions": [
+      "What do you do when a plan goes wrong?",
+      "Describe a time when your first solution to a problem failed.",
+      "Would you make the same choice today?",
+      "When should schools let students solve difficulties for themselves?"
+    ],
+    "bullets": [
+      "what you tried",
+      "why it failed",
+      "what you tried next"
+    ],
+    "keywords": [
+      "attempt",
+      "obstacle",
+      "adjustment"
+    ]
+  },
+  {
+    "mode": "ielts",
+    "topicId": "mentor",
+    "titleZh": "给过你指点的人",
+    "skill": "用例证描写人物",
+    "questions": [
+      "Who do you ask when you need advice?",
+      "Describe someone who helped you see a problem differently.",
+      "Do you still seek that person's advice?",
+      "What makes advice from an older generation relevant today?"
+    ],
+    "bullets": [
+      "how you met",
+      "what they noticed",
+      "how you acted on their advice"
+    ],
+    "keywords": [
+      "perspective",
+      "advice",
+      "change"
+    ]
+  },
+  {
+    "mode": "ielts",
+    "topicId": "place",
+    "titleZh": "城市里安静的一角",
+    "skill": "描写空间与体验",
+    "questions": [
+      "Where do you go when you want some quiet?",
+      "Describe a peaceful place you discovered near where you live.",
+      "Would you tell more people about it?",
+      "How should growing cities protect quiet public spaces?"
+    ],
+    "bullets": [
+      "how you found it",
+      "what it sounds like",
+      "when you go there"
+    ],
+    "keywords": [
+      "location",
+      "sounds",
+      "feeling"
+    ]
+  },
+  {
+    "mode": "ielts",
+    "topicId": "device",
+    "titleZh": "被替代的旧工具",
+    "skill": "比较利弊",
+    "questions": [
+      "What tool do you use almost every day?",
+      "Describe a task you now do differently because of a device.",
+      "Do you still keep the old tool?",
+      "Which traditional skills are worth maintaining as tools improve?"
+    ],
+    "bullets": [
+      "how you did it before",
+      "what the device does",
+      "one drawback"
+    ],
+    "keywords": [
+      "before",
+      "convenience",
+      "loss"
+    ]
+  },
+  {
+    "mode": "ielts",
+    "topicId": "river",
+    "titleZh": "身边的一项环保改变",
+    "skill": "解释机制与影响",
+    "questions": [
+      "Are there green spaces near your home?",
+      "Describe a change you noticed in your local environment.",
+      "Has the change lasted?",
+      "How can communities tell whether an environmental project has worked?"
+    ],
+    "bullets": [
+      "what the area was like before",
+      "who took action",
+      "how you noticed the result"
+    ],
+    "keywords": [
+      "problem",
+      "action",
+      "evidence"
+    ]
+  },
+  {
+    "mode": "ielts",
+    "topicId": "library",
+    "titleZh": "图书馆里的发现",
+    "skill": "组织具体例证",
+    "questions": [
+      "Where do you like to read?",
+      "Describe a useful service you found at a library.",
+      "Would you use it again?",
+      "How should public libraries divide their budgets between books and other services?"
+    ],
+    "bullets": [
+      "why you went",
+      "how you found the service",
+      "who else might use it"
+    ],
+    "keywords": [
+      "visit",
+      "discovery",
+      "use"
+    ]
+  },
+  {
+    "mode": "ielts",
+    "topicId": "keepsake",
+    "titleZh": "舍不得丢的一件物品",
+    "skill": "解释个人意义",
+    "questions": [
+      "Do you keep things from your childhood?",
+      "Describe an object you would find difficult to replace.",
+      "Where do you keep it?",
+      "Why do some objects gain value even when they stop being useful?"
+    ],
+    "bullets": [
+      "where it came from",
+      "what it looks like",
+      "which memory it brings back"
+    ],
+    "keywords": [
+      "origin",
+      "detail",
+      "memory"
+    ]
+  },
+  {
+    "mode": "ielts",
+    "topicId": "transport",
+    "titleZh": "试走一条新路线",
+    "skill": "比较选项",
+    "questions": [
+      "How do you usually get around your town?",
+      "Describe a time you chose an unfamiliar route.",
+      "Would you take it on a busy day?",
+      "What encourages people to try a different form of transport?"
+    ],
+    "bullets": [
+      "where you needed to go",
+      "why you changed routes",
+      "what you discovered"
+    ],
+    "keywords": [
+      "route",
+      "choice",
+      "discovery"
+    ]
+  },
+  {
+    "mode": "ielts",
+    "topicId": "festival",
+    "titleZh": "节日里的一个细节",
+    "skill": "从个人延伸到社会",
+    "questions": [
+      "Which time of year feels special to you?",
+      "Describe one small tradition from a celebration you remember.",
+      "Would you keep this tradition?",
+      "How might communities adapt traditions for people who have recently moved there?"
+    ],
+    "bullets": [
+      "who took part",
+      "what happened",
+      "how you felt about it"
+    ],
+    "keywords": [
+      "people",
+      "custom",
+      "belonging"
+    ]
+  },
+  {
+    "mode": "ielts",
+    "topicId": "meal",
+    "titleZh": "从别人那里学会做菜",
+    "skill": "讲清步骤",
+    "questions": [
+      "Who usually cooks where you live?",
+      "Describe a recipe you learned from another person.",
+      "Have you changed the recipe since?",
+      "What can a society learn about its past from everyday food?"
+    ],
+    "bullets": [
+      "who taught you",
+      "one step you found difficult",
+      "what the result was like"
+    ],
+    "keywords": [
+      "ingredients",
+      "technique",
+      "result"
+    ]
+  },
+  {
+    "mode": "ielts",
+    "topicId": "repair",
+    "titleZh": "一次修理经历",
+    "skill": "分析取舍",
+    "questions": [
+      "Do you usually repair things or replace them?",
+      "Describe something that was repaired successfully.",
+      "Would you attempt the repair yourself?",
+      "What would help households repair more products?"
+    ],
+    "bullets": [
+      "what broke",
+      "how the problem was found",
+      "why the repair mattered"
+    ],
+    "keywords": [
+      "fault",
+      "repair",
+      "value"
+    ]
+  },
+  {
+    "mode": "ielts",
+    "topicId": "teacher",
+    "titleZh": "记住的一堂课",
+    "skill": "用故事说明观点",
+    "questions": [
+      "How did you usually study for a class?",
+      "Describe a lesson that stayed in your memory.",
+      "Have you used that lesson since?",
+      "How can teachers judge whether a lesson is memorable for the right reasons?"
+    ],
+    "bullets": [
+      "the topic",
+      "how the teacher introduced it",
+      "what you took away"
+    ],
+    "keywords": [
+      "topic",
+      "method",
+      "impact"
+    ]
+  },
+  {
+    "mode": "ielts",
+    "topicId": "weather",
+    "titleZh": "天气改变了计划",
+    "skill": "理清事件顺序",
+    "questions": [
+      "Do you check the weather before leaving home?",
+      "Describe a plan that changed because of the weather.",
+      "Was the new plan better?",
+      "How can public events prepare for less predictable weather?"
+    ],
+    "bullets": [
+      "what you intended to do",
+      "when conditions changed",
+      "what you did instead"
+    ],
+    "keywords": [
+      "forecast",
+      "change",
+      "response"
+    ]
+  },
+  {
+    "mode": "ielts",
+    "topicId": "public-art",
+    "titleZh": "公共空间里的作品",
+    "skill": "描述并评价",
+    "questions": [
+      "Do you notice artwork in public places?",
+      "Describe a piece of public art you remember.",
+      "Would you change anything about it?",
+      "Who should choose the artwork displayed in shared spaces?"
+    ],
+    "bullets": [
+      "where it is",
+      "one striking detail",
+      "how people react to it"
+    ],
+    "keywords": [
+      "setting",
+      "detail",
+      "reaction"
+    ]
+  },
+  {
+    "mode": "ielts",
+    "topicId": "listener",
+    "titleZh": "一次被认真倾听的谈话",
+    "skill": "解释人际影响",
+    "questions": [
+      "Who do you enjoy talking to after a busy day?",
+      "Describe a conversation in which someone listened carefully to you.",
+      "Did you speak to that person again?",
+      "Can listening be taught as effectively as public speaking?"
+    ],
+    "bullets": [
+      "what you wanted to say",
+      "how they showed attention",
+      "what changed afterwards"
+    ],
+    "keywords": [
+      "concern",
+      "response",
+      "trust"
+    ]
+  },
+  {
+    "mode": "ielts",
+    "topicId": "volunteer",
+    "titleZh": "参与社区小事",
+    "skill": "从个例推及群体",
+    "questions": [
+      "Do neighbours often help each other where you live?",
+      "Describe a small task you did that helped other people.",
+      "Would you volunteer for it again?",
+      "What responsibilities can volunteers reasonably take on in a community?"
+    ],
+    "bullets": [
+      "how you got involved",
+      "what you did",
+      "who benefited"
+    ],
+    "keywords": [
+      "need",
+      "action",
+      "benefit"
+    ]
+  },
+  {
+    "mode": "ielts",
+    "topicId": "purchase",
+    "titleZh": "认真比较的一次购买",
+    "skill": "说明选择依据",
+    "questions": [
+      "What do you consider before buying something?",
+      "Describe something you compared carefully before buying.",
+      "Would you choose the same one again?",
+      "How do online reviews influence the quality of people's choices?"
+    ],
+    "bullets": [
+      "which options you had",
+      "what mattered most",
+      "how the item worked out"
+    ],
+    "keywords": [
+      "options",
+      "criteria",
+      "decision"
+    ]
+  },
+  {
+    "mode": "ielts",
+    "topicId": "music",
+    "titleZh": "听众与演出现场",
+    "skill": "具体表达感受",
+    "questions": [
+      "When do you usually listen to music?",
+      "Describe a musical performance you heard in person or online.",
+      "Would you hear it differently today?",
+      "How does access to recorded music change the role of live events?"
+    ],
+    "bullets": [
+      "where you heard it",
+      "what stood out",
+      "how it affected your mood"
+    ],
+    "keywords": [
+      "setting",
+      "sound",
+      "feeling"
+    ]
+  },
+  {
+    "mode": "ielts",
+    "topicId": "map",
+    "titleZh": "在陌生地方辨路",
+    "skill": "解释方法",
+    "questions": [
+      "How do you find your way in a new place?",
+      "Describe a time you found a place without knowing the route well.",
+      "Would you use the same method again?",
+      "Which navigation skills should children learn in a world of digital maps?"
+    ],
+    "bullets": [
+      "where you were going",
+      "what information you used",
+      "how you knew you had arrived"
+    ],
+    "keywords": [
+      "landmark",
+      "decision",
+      "arrival"
+    ]
+  },
+  {
+    "mode": "ielts",
+    "topicId": "decision",
+    "titleZh": "一个需要时间的决定",
+    "skill": "权衡并说明理由",
+    "questions": [
+      "Do you make decisions quickly?",
+      "Describe a decision that you chose to think about carefully.",
+      "Was your first instinct accurate?",
+      "Which decisions should be made by groups and which by individuals?"
+    ],
+    "bullets": [
+      "what was at stake",
+      "who or what helped",
+      "why you finally decided"
+    ],
+    "keywords": [
+      "options",
+      "advice",
+      "reason"
+    ]
+  },
+  {
+    "mode": "ielts",
+    "topicId": "sport",
+    "titleZh": "坚持参加的运动",
+    "skill": "给出具体理由",
+    "questions": [
+      "How do people near you stay active?",
+      "Describe a physical activity you enjoyed more than you expected.",
+      "Would you introduce it to a friend?",
+      "How can public spaces make exercise accessible to different age groups?"
+    ],
+    "bullets": [
+      "where you tried it",
+      "what surprised you",
+      "what made it enjoyable"
+    ],
+    "keywords": [
+      "expectation",
+      "surprise",
+      "access"
+    ]
+  },
+  {
+    "mode": "ielts",
+    "topicId": "book",
+    "titleZh": "改变想法的一本书",
+    "skill": "区分观点和例证",
+    "questions": [
+      "What sort of things do you read for pleasure?",
+      "Describe something you read that changed a view you held.",
+      "Have you discussed it with anyone?",
+      "Should schools encourage students to read material they disagree with?"
+    ],
+    "bullets": [
+      "what you believed before",
+      "one point the author made",
+      "what you think now"
+    ],
+    "keywords": [
+      "assumption",
+      "example",
+      "reconsideration"
+    ]
+  },
+  {
+    "mode": "ielts",
+    "topicId": "garden",
+    "titleZh": "种植与照料",
+    "skill": "说明长期变化",
+    "questions": [
+      "Do you see many plants on your daily route?",
+      "Describe a plant or garden that someone cared for over time.",
+      "Who used the space most often?",
+      "What roles can shared gardens play in crowded cities?"
+    ],
+    "bullets": [
+      "where it was",
+      "what care it needed",
+      "how it changed"
+    ],
+    "keywords": [
+      "care",
+      "season",
+      "community"
+    ]
+  },
+  {
+    "mode": "ielts",
+    "topicId": "market",
+    "titleZh": "市场里的一次交流",
+    "skill": "叙述与比较",
+    "questions": [
+      "Where do people in your area buy everyday items?",
+      "Describe a conversation you had while shopping at a market.",
+      "Would you return to that stall?",
+      "What can local markets offer that online shops find difficult to provide?"
+    ],
+    "bullets": [
+      "what you were looking for",
+      "what the seller told you",
+      "what you decided"
+    ],
+    "keywords": [
+      "question",
+      "advice",
+      "choice"
+    ]
+  },
+  {
+    "mode": "ielts",
+    "topicId": "waiting",
+    "titleZh": "等待公共服务",
+    "skill": "区分个人需求与公共选择",
+    "questions": [
+      "How do you usually spend time in a queue?",
+      "Describe a time you waited to use a public service.",
+      "Was the waiting time explained?",
+      "How should limited public services decide who gets help first?"
+    ],
+    "bullets": [
+      "what service it was",
+      "how the waiting system worked",
+      "what could have made it easier"
+    ],
+    "keywords": [
+      "need",
+      "queue",
+      "fairness"
+    ]
+  },
+  {
+    "mode": "ielts",
+    "topicId": "team",
+    "titleZh": "一起完成的小任务",
+    "skill": "说明个人贡献",
+    "questions": [
+      "Do you prefer to work alone or with a few people?",
+      "Describe a task you completed with someone whose approach differed from yours.",
+      "Would you divide the work differently next time?",
+      "When can differences within a team improve its results?"
+    ],
+    "bullets": [
+      "what needed doing",
+      "how your approaches differed",
+      "what each person contributed"
+    ],
+    "keywords": [
+      "difference",
+      "role",
+      "outcome"
+    ]
+  },
+  {
+    "mode": "ielts",
+    "topicId": "photo",
+    "titleZh": "一张意外留下的照片",
+    "skill": "以细节支撑描述",
+    "questions": [
+      "What do you most often take photographs of?",
+      "Describe a photograph that captured something you did not notice at first.",
+      "Have you shown it to someone else?",
+      "How do photographs influence what people remember about a place?"
+    ],
+    "bullets": [
+      "where it was taken",
+      "what you noticed later",
+      "why it interested you"
+    ],
+    "keywords": [
+      "moment",
+      "detail",
+      "memory"
+    ]
+  },
+  {
+    "mode": "ielts",
+    "topicId": "language",
+    "titleZh": "找到更清楚的说法",
+    "skill": "重述与澄清",
+    "questions": [
+      "When do you use more than one language?",
+      "Describe a time you found another way to explain something.",
+      "Did the other person ask a question?",
+      "How can public information be made clear to speakers of different languages?"
+    ],
+    "bullets": [
+      "what you wanted to explain",
+      "why it was difficult",
+      "how you made yourself understood"
+    ],
+    "keywords": [
+      "idea",
+      "example",
+      "understanding"
+    ]
+  },
+  {
+    "mode": "phd",
+    "topicId": "self60",
+    "titleZh": "一分钟自我介绍",
+    "skill": "压缩背景与研究目标",
+    "questions": [
+      "Could you introduce yourself in sixty seconds and end with one research question?",
+      "What experience first led you to that question?",
+      "Which detail would you keep if you had just thirty seconds?",
+      "What would you ask about the group's research direction?"
+    ],
+    "bullets": [],
+    "keywords": [
+      "question",
+      "evidence",
+      "limits"
+    ]
+  },
+  {
+    "mode": "phd",
+    "topicId": "self120",
+    "titleZh": "两分钟研究自述",
+    "skill": "组织研究叙事",
+    "questions": [
+      "Could you introduce your research interests in two minutes?",
+      "Which experience best illustrates how you work?",
+      "What would be the most uncertain next step in that direction?",
+      "What would you want to learn about supervision in the first year?"
+    ],
+    "bullets": [],
+    "keywords": [
+      "question",
+      "evidence",
+      "limits"
+    ]
+  },
+  {
+    "mode": "phd",
+    "topicId": "motivation",
+    "titleZh": "为什么现在读博",
+    "skill": "解释选择与契合度",
+    "questions": [
+      "Why are you considering a doctorate at this point?",
+      "Which problem would a doctorate give you time to investigate?",
+      "What might make another career path a better choice?",
+      "What question would help you assess your fit with the group?"
+    ],
+    "bullets": [],
+    "keywords": [
+      "question",
+      "evidence",
+      "limits"
+    ]
+  },
+  {
+    "mode": "phd",
+    "topicId": "contribution",
+    "titleZh": "说清个人研究贡献",
+    "skill": "区分个人与团队工作",
+    "questions": [
+      "Choose a project you are allowed to discuss. What question did it address?",
+      "Which decision in that project was yours to make?",
+      "What evidence would help a reader identify the effect of your contribution?",
+      "What would you ask about ownership of collaborative projects?"
+    ],
+    "bullets": [],
+    "keywords": [
+      "question",
+      "evidence",
+      "limits"
+    ]
+  },
+  {
+    "mode": "phd",
+    "topicId": "methods",
+    "titleZh": "方法、数据与证据",
+    "skill": "说明方法假设",
+    "questions": [
+      "What is one method you have used or hope to evaluate?",
+      "How would you select data that can answer your question?",
+      "Which assumption would you test before interpreting a result?",
+      "What data access or methodological support would you ask about?"
+    ],
+    "bullets": [],
+    "keywords": [
+      "question",
+      "evidence",
+      "limits"
+    ]
+  },
+  {
+    "mode": "phd",
+    "topicId": "baseline",
+    "titleZh": "公平的基线比较",
+    "skill": "解释对照与混杂因素",
+    "questions": [
+      "What would count as a meaningful improvement in a study you could describe?",
+      "How would you choose and tune a fair comparison method?",
+      "What else, besides the proposed method, might explain a difference?",
+      "What expectations about reporting comparisons would you want to clarify?"
+    ],
+    "bullets": [],
+    "keywords": [
+      "question",
+      "evidence",
+      "limits"
+    ]
+  },
+  {
+    "mode": "phd",
+    "topicId": "limitations",
+    "titleZh": "回应局限与质疑",
+    "skill": "用证据界定结论",
+    "questions": [
+      "Pick a research claim you are comfortable discussing. How strong is the evidence?",
+      "Where might your argument stop applying?",
+      "How would you respond to a reviewer who asks for a more demanding test?",
+      "What opportunities would you look for to discuss negative results?"
+    ],
+    "bullets": [],
+    "keywords": [
+      "question",
+      "evidence",
+      "limits"
+    ]
+  },
+  {
+    "mode": "phd",
+    "topicId": "future",
+    "titleZh": "研究计划与备选路线",
+    "skill": "安排可行的里程碑",
+    "questions": [
+      "What question would you like to investigate first?",
+      "What is the smallest study that could inform your next decision?",
+      "If the data you need never arrive, how would you adapt?",
+      "What would you ask about milestones for a new doctoral student?"
+    ],
+    "bullets": [],
+    "keywords": [
+      "question",
+      "evidence",
+      "limits"
+    ]
+  },
+  {
+    "mode": "phd",
+    "topicId": "team",
+    "titleZh": "研究合作与调试",
+    "skill": "讲清解决问题的过程",
+    "questions": [
+      "Describe a research or learning task in which a difficulty slowed progress.",
+      "What did you investigate yourself, and when did you seek another view?",
+      "What would have changed your mind about the cause of the difficulty?",
+      "How would you ask about conflict resolution in a team?"
+    ],
+    "bullets": [],
+    "keywords": [
+      "question",
+      "evidence",
+      "limits"
+    ]
+  },
+  {
+    "mode": "phd",
+    "topicId": "bridge",
+    "titleZh": "跨领域研究兴趣",
+    "skill": "连接已有方法与新问题",
+    "questions": [
+      "Which area, if any, interests you at the intersection of statistics and AI?",
+      "Choose a possible medical AI or agent evaluation question. How would you approach it?",
+      "What would need validation before the method could be used in practice?",
+      "What would you ask a group about domain expertise and collaboration?"
+    ],
+    "bullets": [],
+    "keywords": [
+      "question",
+      "evidence",
+      "limits"
+    ]
+  },
+  {
+    "mode": "phd",
+    "topicId": "advisor",
+    "titleZh": "向导师提出问题",
+    "skill": "提出具体且开放的问题",
+    "questions": [
+      "What would you want to learn before joining a research group?",
+      "How could you turn that interest into a specific question for a prospective supervisor?",
+      "If you received a vague answer, how would you ask for an example?",
+      "Which single question would you save for the end of the interview?"
+    ],
+    "bullets": [],
+    "keywords": [
+      "question",
+      "evidence",
+      "limits"
+    ]
+  },
+  {
+    "mode": "everyday",
+    "topicId": "trattoria",
+    "titleZh": "在街角餐厅点餐",
+    "skill": "表达饮食偏好",
+    "questions": [
+      "Good evening! Would you like a table inside or on the terrace?",
+      "What would you like to order?",
+      "The sauce contains cream. Would you like me to suggest another dish?",
+      "Would you like to pay together or separately?"
+    ],
+    "bullets": [],
+    "keywords": [
+      "a table for two",
+      "without cream"
+    ]
+  },
+  {
+    "mode": "everyday",
+    "topicId": "rail",
+    "titleZh": "搭上沿海的慢火车",
+    "skill": "问清车次和票价",
+    "questions": [
+      "Hello! Where would you like to travel today?",
+      "Would you prefer a direct train or a cheaper ticket?",
+      "Your train leaves from a different platform today. Shall I show you where?",
+      "Can I help you with anything else before you go?"
+    ],
+    "bullets": [],
+    "keywords": [
+      "return ticket",
+      "platform"
+    ]
+  },
+  {
+    "mode": "everyday",
+    "topicId": "hotel",
+    "titleZh": "在旅途中办理入住",
+    "skill": "说明预订和入住需求",
+    "questions": [
+      "Welcome! Do you have a reservation with us?",
+      "What kind of room did you book?",
+      "We have a quieter room on a higher floor. Would that work for you?",
+      "What time would you like to check out?"
+    ],
+    "bullets": [],
+    "keywords": [
+      "under my name",
+      "late checkout"
+    ]
+  },
+  {
+    "mode": "everyday",
+    "topicId": "directions",
+    "titleZh": "在陌生街区问路",
+    "skill": "确认路线和地标",
+    "questions": [
+      "Hello! You look like you are looking for somewhere. Where are you headed?",
+      "Would you prefer to walk or take the bus?",
+      "There are two entrances. Which one is on your map?",
+      "Would you like me to repeat the last turn?"
+    ],
+    "bullets": [],
+    "keywords": [
+      "on foot",
+      "at the corner"
+    ]
+  },
+  {
+    "mode": "everyday",
+    "topicId": "cafe",
+    "titleZh": "在咖啡馆聊天",
+    "skill": "自然提出要求",
+    "questions": [
+      "Hi there! What can I get started for you?",
+      "Would you like milk with that?",
+      "We are out of oat milk. Would you like a different option?",
+      "Is that for here or to go?"
+    ],
+    "bullets": [],
+    "keywords": [
+      "for here",
+      "instead"
+    ]
+  },
+  {
+    "mode": "everyday",
+    "topicId": "museum",
+    "titleZh": "在美术馆预约参观",
+    "skill": "安排时间与询问细节",
+    "questions": [
+      "Welcome to the museum! What would you like to see today?",
+      "Which time would suit you for the guided visit?",
+      "The morning visit is fully booked. Could you come after lunch?",
+      "Would you like directions to the meeting point?"
+    ],
+    "bullets": [],
+    "keywords": [
+      "guided tour",
+      "meeting point"
+    ]
+  },
+  {
+    "mode": "everyday",
+    "topicId": "shopping",
+    "titleZh": "在小店换一件衣服",
+    "skill": "解释问题与协商方案",
+    "questions": [
+      "Hello! What can I help you with today?",
+      "What was wrong with the item you bought?",
+      "We have another size in blue. Would you like to try it?",
+      "Would you prefer an exchange or a refund?"
+    ],
+    "bullets": [],
+    "keywords": [
+      "receipt",
+      "another size"
+    ]
+  },
+  {
+    "mode": "everyday",
+    "topicId": "luggage",
+    "titleZh": "在机场寻找行李",
+    "skill": "描述物品和联系方式",
+    "questions": [
+      "Welcome to the baggage desk. Which flight did you arrive on?",
+      "Could you describe your suitcase for me?",
+      "There are two similar bags. What detail makes yours different?",
+      "Where can we reach you when we find it?"
+    ],
+    "bullets": [],
+    "keywords": [
+      "baggage tag",
+      "contact number"
+    ]
+  }
+]

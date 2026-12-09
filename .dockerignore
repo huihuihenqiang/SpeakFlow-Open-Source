@@ -1,0 +1,14 @@
+**
+!requirements.lock
+!server/
+!server/**
+!web/
+!web/**
+!prompts/
+!prompts/**
+!data/
+!data/**
+!scripts/
+!scripts/**
+**/__pycache__
+**/*.pyc

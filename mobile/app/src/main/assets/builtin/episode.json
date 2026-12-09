@@ -1,0 +1,131 @@
+{
+  "title": "The Lemon Shelf",
+  "description": "艾玛讲述了公寓门厅里一袋柠檬如何悄悄变成邻居们分享食谱和善意的小仪式。",
+  "audio": "episode.m4a",
+  "lines": [
+    {
+      "end": 7.15,
+      "speaker": "Emma",
+      "start": 0.0,
+      "text": "I went downstairs for the mail and found a paper bag of lemons on our lobby table, with a note saying, “Take one.”"
+    },
+    {
+      "end": 14.55,
+      "speaker": "Alex",
+      "start": 7.35,
+      "text": "That is already a better welcome than my building offers; our lobby table has one lonely glove and a very judgmental houseplant."
+    },
+    {
+      "end": 21.45,
+      "speaker": "Emma",
+      "start": 14.75,
+      "text": "I took a lemon, then felt oddly guilty, like I’d stolen fruit from a tiny, polite grocery store."
+    },
+    {
+      "end": 28.45,
+      "speaker": "Alex",
+      "start": 21.65,
+      "text": "A handwritten note can do that; suddenly one lemon comes with a whole imaginary committee watching your choices."
+    },
+    {
+      "end": 34.7,
+      "speaker": "Emma",
+      "start": 28.65,
+      "text": "The next morning, there were two more lemons and a recipe card for lemon cake, written in blue marker."
+    },
+    {
+      "end": 41.15,
+      "speaker": "Alex",
+      "start": 34.9,
+      "text": "Now we’re moving from fruit distribution into community theater, and I respect the ambition of that blue marker."
+    },
+    {
+      "end": 46.65,
+      "speaker": "Emma",
+      "start": 41.35,
+      "text": "I made the cake that evening, though I had to borrow a loaf tin from my neighbor, Mrs. Alvarez."
+    },
+    {
+      "end": 53.1,
+      "speaker": "Alex",
+      "start": 46.85,
+      "text": "Did she hand it over with a recipe, or did the tin arrive with a mysterious family history?"
+    },
+    {
+      "end": 59.35,
+      "speaker": "Emma",
+      "start": 53.3,
+      "text": "She gave me the tin and said, “Bring it back whenever,” then asked whether I’d tried the lemon shelf."
+    },
+    {
+      "end": 66.35,
+      "speaker": "Alex",
+      "start": 59.55,
+      "text": "That’s how they get you; first a lemon, then a cake tin, and suddenly you’re attending the building’s secret council."
+    },
+    {
+      "end": 74.9,
+      "speaker": "Emma",
+      "start": 66.55,
+      "text": "There wasn’t a council, but when I returned the tin, Mrs. Alvarez introduced me to Ben from upstairs, who’d brought the lemons."
+    },
+    {
+      "end": 82.45,
+      "speaker": "Alex",
+      "start": 75.1,
+      "text": "I like Ben already; he has the energy of someone who buys a bag of fruit and accidentally starts a neighborhood."
+    },
+    {
+      "end": 88.0,
+      "speaker": "Emma",
+      "start": 82.65,
+      "text": "He said his tree had produced more lemons than his kitchen could handle, so he put a few out for anyone."
+    },
+    {
+      "end": 93.9,
+      "speaker": "Alex",
+      "start": 88.2,
+      "text": "A classic problem, right up there with having too many tomatoes and not enough friends who own salad bowls."
+    },
+    {
+      "end": 101.55,
+      "speaker": "Emma",
+      "start": 94.1,
+      "text": "The shelf now has recipe cards, a jar of clothespins, and one small sign asking people to leave a lemon if they take one."
+    },
+    {
+      "end": 109.05,
+      "speaker": "Alex",
+      "start": 101.75,
+      "text": "That seems fair, although I’d worry about the clothespins quietly becoming the most valuable currency in your building."
+    },
+    {
+      "end": 116.1,
+      "speaker": "Emma",
+      "start": 109.25,
+      "text": "Yesterday I left a lemon and found a note thanking me for the cake, even though I never told anyone I’d baked it."
+    },
+    {
+      "end": 123.5,
+      "speaker": "Alex",
+      "start": 116.3,
+      "text": "Mrs. Alvarez must have shared a slice; this is a very efficient network, with citrus as its official postal service."
+    },
+    {
+      "end": 130.05,
+      "speaker": "Emma",
+      "start": 123.7,
+      "text": "I’m thinking of adding my grandmother’s lemon biscuit recipe, and maybe a little basket for returning tins."
+    },
+    {
+      "end": 137.0,
+      "speaker": "Alex",
+      "start": 130.25,
+      "text": "Do it, but label the basket clearly, or by next week you’ll be managing a tiny, delicious lending library."
+    }
+  ],
+  "duration": 137.0,
+  "fictional": true,
+  "generatedOn": "2026-12-08",
+  "channel": "life"
+}

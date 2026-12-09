@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+.venv/
+storage/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.sqlite*
+*.db*
+backups/
+.ruff_cache/
+*.p12
+*.jks
+*.keystore
+*.apk
+!database/speakflow-starter.sqlite3
